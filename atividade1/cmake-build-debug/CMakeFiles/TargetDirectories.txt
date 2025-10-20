@@ -1,0 +1,3 @@
+/home/juan-pablo/CLionProjects/atividade1/cmake-build-debug/CMakeFiles/atividade1.dir
+/home/juan-pablo/CLionProjects/atividade1/cmake-build-debug/CMakeFiles/edit_cache.dir
+/home/juan-pablo/CLionProjects/atividade1/cmake-build-debug/CMakeFiles/rebuild_cache.dir
